@@ -37,7 +37,7 @@ This directory is a **working project**. It is not the master template, which re
 | `decisions` | Architecture Decision Records (ADRs). Each entry captures a decision, its context, the alternatives weighed, and the consequences accepted. |
 | `developer` | Internal engineering documentation: conventions, workflows, debugging guides, and contributor-facing notes. |
 | `references` | External material worth preserving: specifications, standards, vendor documentation, and research. |
-| `setup` | Installation, environment configuration, and getting-started instructions. |
+| `setup` | Installation, environment configuration, and getting-started instructions. Start with [`docs/setup/new-project-quick-start.md`](docs/setup/new-project-quick-start.md), then [`docs/setup/project-lifecycle.md`](docs/setup/project-lifecycle.md) for the full lifecycle workflow. |
 | `standards` | The standards library: the rules governing how work is performed in this repository and in every project created from it. Indexed in [`docs/standards/README.md`](docs/standards/README.md). |
 | `user` | End-user documentation: guides, tutorials, and manuals for people using the software. |
 

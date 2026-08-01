@@ -7,7 +7,22 @@ Entries follow
 
 ## [Unreleased]
 
-Nothing yet.
+### Added
+
+- **New Project Quick Start** at
+  [`docs/setup/new-project-quick-start.md`](../setup/new-project-quick-start.md) — an
+  operational guide covering prerequisites, the repository layout and what belongs in
+  each directory, creating a project from the framework, the PowerShell commands for
+  each step, copy-paste Claude Code prompts that state what may be modified, committed,
+  or pushed, the documentation update matrix, the daily workflow, common mistakes, and
+  checklists for creation, commit, push, and remote verification.
+- **Project Lifecycle** at
+  [`docs/setup/project-lifecycle.md`](../setup/project-lifecycle.md) — the master
+  operational workflow covering the twelve stages from idea to maintenance, the
+  responsibilities of each participant at each stage, a documentation update matrix
+  keyed by what changed, the decision points that require an ADR or a changelog,
+  README, or CLAUDE.md update, summaries of the Git and Claude workflows with their
+  authorization boundaries, and checklists for project health, end of day, and release.
 
 ## [1.0.0] — 2026-08-01
 
